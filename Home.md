@@ -15,6 +15,7 @@
 * [[명령어 정리]]
 * [[사용자제거방법]]
 * [[gitignore]]
+* [[gitdesk]]
 
 ## github
 
