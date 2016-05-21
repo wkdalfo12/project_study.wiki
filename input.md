@@ -4,7 +4,7 @@
 * 엘리먼트 `<input />`
 * `<fieldset>` 은 인풋을 사용할때 항상 감싸기 
 
-> `<fieldset>` 을 사용할때는 항상 그다음에 `<legend>` 필수!
+> `<fieldset>` 을 사용할때는 항상 그다음에 `<legend>` 부제목 필수!
 
 ### type종류
 * text = 텍스트를 입력받을때
