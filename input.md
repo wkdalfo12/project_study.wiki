@@ -27,4 +27,4 @@
 
 > `<input type="text" id="userId">`
 
-> 라벨 for 부분과 id 부분이 동일해야 라벨로 연결된것임
+> label for 부분과 id 부분이 동일해야 라벨로 연결된것임
