@@ -22,7 +22,7 @@
 
 * 인풋의 속성들 정리되어 있는 사이트
 
-> http://www.3school.com/tags/att_input_type.asp
+> http://www.w3schools.com/tags/att_input_type.asp
 
 ### 라벨
 * 아이디랑 칸을 이어주는것 ( 아이디부분을 선택해도 칸에 커서가 감 - 편리성 )
