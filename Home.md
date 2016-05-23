@@ -9,7 +9,7 @@
 * [[theme 변경방법]]
 * [[emmet 사용방법]]
 * [[아톰기능]]
-* [[pull]]
+* [[pull/push]]
 
 ## git
 
