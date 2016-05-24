@@ -1,2 +1,2 @@
-[[block]]
-[[inline]]
+* [[block]]
+* [[inline]]
