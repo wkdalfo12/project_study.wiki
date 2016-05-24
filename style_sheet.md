@@ -1,6 +1,6 @@
 1.  [[inline형식]]
 1.  [[internal형식]]
-1.  [[external]]
+1.  [[external형식]]
 
 ### 기본
 
