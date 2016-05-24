@@ -30,7 +30,7 @@
 * [[구성]]
 * [[테이블]]
 * [[html5]]
-* [[styles_sheet]]
+* [[style_sheet]]
 
 ## TAG
 
