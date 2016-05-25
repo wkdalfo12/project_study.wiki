@@ -3,9 +3,9 @@
 * background-color
 * background-position 백그라운드 위치를잡아줌-이미지가 왔다리갔다리
 
-               > background-position:center center; 센터 센터-이미지가 백그라운드를 기준으로 가운데로옴
+               > background-position:center center;센터 센터-이미지가 백그라운드를 기준으로 가운데로옴
 
-               > background-position:50%; - 퍼센트로 해도됨 (센터로옴)
+               > background-position:50%;-퍼센트로 해도됨 (센터로옴)
 
 * background-repeat 반복여부 (이미지가 넓이에 맞춰 여러개들어감)
 
