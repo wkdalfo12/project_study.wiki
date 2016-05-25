@@ -38,9 +38,11 @@
                      L
                 </div>
                 <div class="right">
-                     R                      <----- left에 float:left 넣어주면 뒤에center가 들어가고 그 밑에right 이 들어가기때문에 
-                                                               center랑 right 자리를 바꿔주면 float이 들어가서
-                                                               left 는 왼쪽 right은 오른쪽 으로 가고 center는 가운데로 옴!
+                     R              <----- left에 float:left 넣어주면 뒤에center가 들어가고 그 밑에
+                                                        right 이 들어가기때문에 
+                                                        center랑 right 자리를 바꿔주면 float이 들어가서
+                                                        left 는 왼쪽 right은 오른쪽 으로 가고 
+                                                        center는 가운데로 옴!
                 </div>
                 <div class="center">
                      C
